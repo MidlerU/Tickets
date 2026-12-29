@@ -44,6 +44,23 @@ namespace TicketsApp
             else if (Category == TicketCategory.Premium) Category = TicketCategory.Platinum;
         }
     }
+
+    public class BoxOffice
+    {
+        public string Name { get; set; }
+        public List<Ticket> Tickets { get; set; } = new List<Ticket>();
+
+        public BoxOffice(String name)
+        {
+            Name = name;
+            Tickets = new List<Ticket>();
+        }
+        public void AddtTicket(Ticket ticket)
+        {
+            Tickets.Add(ticket);
+        }
+    }
+
     public partial class FormTickets : Form
     {
 
